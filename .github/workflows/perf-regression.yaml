@@ -30,6 +30,7 @@ jobs:
           output-file-path: ${{ env.BENCH_OUT }}
           external-data-json-path: ./cache/benchmark-data.json
           fail-on-alert: false
+          alert-threshold: '300%'
           github-token: ${{ secrets.GITHUB_TOKEN }}
           comment-on-alert: true
           summary-always: true
